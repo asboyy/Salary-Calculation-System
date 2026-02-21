@@ -1,0 +1,9 @@
+D:\MATERI KULIAH\SEMESTER 4\Software Arsitektur\Aplikasi Gaji Pegawai\Aplikasi Gaji Pegawai\obj\x86\Debug\Aplikasi_Gaji_Pegawai.Form1.resources
+D:\MATERI KULIAH\SEMESTER 4\Software Arsitektur\Aplikasi Gaji Pegawai\Aplikasi Gaji Pegawai\obj\x86\Debug\Aplikasi_Gaji_Pegawai.Resources.resources
+D:\MATERI KULIAH\SEMESTER 4\Software Arsitektur\Aplikasi Gaji Pegawai\Aplikasi Gaji Pegawai\obj\x86\Debug\Aplikasi Gaji Pegawai.vbproj.GenerateResource.Cache
+D:\MATERI KULIAH\SEMESTER 4\Software Arsitektur\Aplikasi Gaji Pegawai\Aplikasi Gaji Pegawai\bin\Debug\Aplikasi Gaji Pegawai.exe
+D:\MATERI KULIAH\SEMESTER 4\Software Arsitektur\Aplikasi Gaji Pegawai\Aplikasi Gaji Pegawai\bin\Debug\Aplikasi Gaji Pegawai.pdb
+D:\MATERI KULIAH\SEMESTER 4\Software Arsitektur\Aplikasi Gaji Pegawai\Aplikasi Gaji Pegawai\bin\Debug\Aplikasi Gaji Pegawai.xml
+D:\MATERI KULIAH\SEMESTER 4\Software Arsitektur\Aplikasi Gaji Pegawai\Aplikasi Gaji Pegawai\obj\x86\Debug\Aplikasi Gaji Pegawai.exe
+D:\MATERI KULIAH\SEMESTER 4\Software Arsitektur\Aplikasi Gaji Pegawai\Aplikasi Gaji Pegawai\obj\x86\Debug\Aplikasi Gaji Pegawai.xml
+D:\MATERI KULIAH\SEMESTER 4\Software Arsitektur\Aplikasi Gaji Pegawai\Aplikasi Gaji Pegawai\obj\x86\Debug\Aplikasi Gaji Pegawai.pdb
